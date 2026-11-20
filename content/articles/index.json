@@ -1733,5 +1733,28 @@
     "draft": false,
     "updated": null,
     "networkLinks": []
+  },
+  {
+    "slug": "chatgpt-voice-mode-vs-dictation",
+    "title": "ChatGPT Voice Mode vs Dictation: Which to Use and When",
+    "description": "Voice mode is a two-way spoken chat. Dictation turns speech into text you edit first. Learn the difference, how to check transcripts, and a safe practice exercise.",
+    "seoTitle": "ChatGPT Voice Mode vs Dictation: A Plain Comparison",
+    "focusKeyword": "chatgpt voice mode vs dictation",
+    "tags": [
+      "ChatGPT voice mode",
+      "dictation",
+      "beginner AI",
+      "speech to text",
+      "AI basics",
+      "verify AI output"
+    ],
+    "pubDate": "2026-11-19",
+    "image": "/images/articles/chatgpt-voice-mode-vs-dictation.webp",
+    "imageAlt": "ChatGPT Voice Mode vs Dictation: Which to Use and When: chatgpt voice mode vs dictation",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "draft": false,
+    "updated": null,
+    "networkLinks": []
   }
 ]
