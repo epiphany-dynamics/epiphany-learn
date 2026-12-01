@@ -1756,5 +1756,28 @@
     "draft": false,
     "updated": null,
     "networkLinks": []
+  },
+  {
+    "slug": "chatgpt-for-writing",
+    "title": "ChatGPT for Writing: Draft, Tidy, Then Check Every Word",
+    "description": "A beginner guide to using ChatGPT for emails, notes and short posts: a safe first exercise, a simple prompt, and a checklist to own the final words before sending.",
+    "seoTitle": "ChatGPT for Writing: A Beginner's Safe Way to Start",
+    "focusKeyword": "chatgpt for writing",
+    "tags": [
+      "chatgpt",
+      "ai writing",
+      "beginners",
+      "emails",
+      "prompting",
+      "fact checking"
+    ],
+    "pubDate": "2026-12-01",
+    "image": "/images/articles/chatgpt-for-writing.webp",
+    "imageAlt": "ChatGPT for Writing: Draft, Tidy, Then Check Every Word: chatgpt for writing",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "draft": false,
+    "updated": null,
+    "networkLinks": []
   }
 ]
