@@ -1779,5 +1779,27 @@
     "draft": false,
     "updated": null,
     "networkLinks": []
+  },
+  {
+    "slug": "chatgpt-caricature",
+    "title": "ChatGPT Caricature: What You Share and the Setting to Check",
+    "description": "How the ChatGPT caricature trend works, what you share when you upload a photo, and which data setting decides whether your chats can help train OpenAI models.",
+    "seoTitle": "ChatGPT Caricature: What You Share When You Upload",
+    "focusKeyword": "chatgpt caricature",
+    "tags": [
+      "chatgpt caricature",
+      "chatgpt images",
+      "ai privacy",
+      "photo upload",
+      "beginner ai"
+    ],
+    "pubDate": "2026-12-03",
+    "image": "/images/articles/chatgpt-caricature.webp",
+    "imageAlt": "ChatGPT Caricature: What You Share and the Setting to Check: chatgpt caricature",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "draft": false,
+    "updated": null,
+    "networkLinks": []
   }
 ]
