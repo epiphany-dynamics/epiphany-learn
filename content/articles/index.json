@@ -1801,5 +1801,27 @@
     "draft": false,
     "updated": null,
     "networkLinks": []
+  },
+  {
+    "slug": "who-owns-chatgpt",
+    "title": "Who Owns ChatGPT? OpenAI's Structure in Plain English",
+    "description": "ChatGPT is made by OpenAI. Learn how the OpenAI Foundation and OpenAI Group PBC fit together and why that matters less than what you choose to share.",
+    "seoTitle": "Who Owns ChatGPT? A Plain-English Answer",
+    "focusKeyword": "who owns chatgpt",
+    "tags": [
+      "ChatGPT",
+      "OpenAI",
+      "AI basics",
+      "privacy",
+      "beginners"
+    ],
+    "pubDate": "2026-12-05",
+    "image": "/images/articles/who-owns-chatgpt.webp",
+    "imageAlt": "Who Owns ChatGPT? OpenAI's Structure in Plain English: who owns chatgpt",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "draft": false,
+    "updated": null,
+    "networkLinks": []
   }
 ]
