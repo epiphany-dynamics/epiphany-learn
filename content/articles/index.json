@@ -1823,5 +1823,27 @@
     "draft": false,
     "updated": null,
     "networkLinks": []
+  },
+  {
+    "slug": "chatgpt-translate",
+    "title": "ChatGPT Translate: How to Translate and Check the Result",
+    "description": "Learn how to translate a message with ChatGPT, ask for a polite or casual tone, and know when a fluent person should check the result before you send it.",
+    "seoTitle": "ChatGPT Translate: A Beginner's Guide to Tone and Checks",
+    "focusKeyword": "chatgpt translate",
+    "tags": [
+      "chatgpt translate",
+      "ai translation",
+      "chatgpt for beginners",
+      "everyday ai tasks",
+      "prompt tone"
+    ],
+    "pubDate": "2026-12-08",
+    "image": "/images/articles/chatgpt-translate.webp",
+    "imageAlt": "ChatGPT Translate: How to Translate and Check the Result: chatgpt translate",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "draft": false,
+    "updated": null,
+    "networkLinks": []
   }
 ]
