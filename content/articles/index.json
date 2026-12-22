@@ -1845,5 +1845,27 @@
     "draft": false,
     "updated": null,
     "networkLinks": []
+  },
+  {
+    "slug": "what-does-gpt-stand-for-in-chatgpt",
+    "title": "What Does GPT Stand For in ChatGPT? A Plain-English Answer",
+    "description": "GPT stands for generative pretrained transformer. Learn what each word means, how it shapes ChatGPT's answers, and a safe five-minute exercise to see it yourself.",
+    "seoTitle": "What Does GPT Stand For in ChatGPT? Plain English",
+    "focusKeyword": "what does gpt stand for in chatgpt",
+    "tags": [
+      "ChatGPT",
+      "GPT",
+      "large language models",
+      "AI basics",
+      "beginner AI"
+    ],
+    "pubDate": "2026-12-17",
+    "image": "/images/articles/what-does-gpt-stand-for-in-chatgpt.webp",
+    "imageAlt": "What Does GPT Stand For in ChatGPT? A Plain-English Answer: what does gpt stand for in chatgpt",
+    "imageWidth": 1536,
+    "imageHeight": 1024,
+    "draft": false,
+    "updated": null,
+    "networkLinks": []
   }
 ]
